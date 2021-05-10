@@ -1,5 +1,5 @@
 Welcome to the next-blog wiki!
 
 <table>
-<tr><td>test</td><td>test</td><td>test</td></tr>
+<tr><td width="33%">test</td><td width="33%">test</td><td width="33%">test</td></tr>
 </table>

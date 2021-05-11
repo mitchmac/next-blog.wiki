@@ -1,5 +1,5 @@
 Welcome to the next-blog wiki!
 
-|Test|Test2|Test3|
+|Now|Next|Later|
 |---|---|---|
 |Test|Test|Test|

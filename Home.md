@@ -1,5 +1,11 @@
-Welcome to the next-blog wiki!
-
-|Now|Next|Later|
+|Now|||
 |---|---|---|
 |Test|Test|Test|
+
+|Next|||
+|---|---|---|
+|Test|Test|Test|
+
+|Later|||
+|---|---|---|
+|Hi|||

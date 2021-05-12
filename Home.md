@@ -9,3 +9,10 @@
 |Later|||
 |---|---|---|
 |Hi|||
+
+
+```javascript
+ function awesome() {
+   console.log('foo');
+ }
+```
